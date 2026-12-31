@@ -23,3 +23,6 @@ pnpm-lock.yaml export-ignore
 Makefile export-ignore
 *.sh export-ignore
 *.md export-ignore
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.markdown export-ignore
