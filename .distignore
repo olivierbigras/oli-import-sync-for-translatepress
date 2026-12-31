@@ -32,3 +32,6 @@ node_modules
 Makefile
 phpcs.xml.dist
 phpunit.xml.dist
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.markdown
